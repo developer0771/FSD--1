@@ -8,3 +8,11 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local configuration and runtime logs
+.env
+.env.*
+!.env.example
+*.log
+logs/
+coverage/
