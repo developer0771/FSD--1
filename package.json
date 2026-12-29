@@ -1,0 +1,18 @@
+{
+  "name": "fsd-node-practicals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GraphQL, HTML routes and MongoDB exercises for the FSD lab",
+  "scripts": {
+    "graphql": "node Experiment-4/query.js",
+    "pages": "node Experiment-6/pages.js",
+    "db:setup": "node Experiment-7/setup.js",
+    "db:students": "node Experiment-8/students.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-graphql": "0.12.0",
+    "graphql": "^15.11.0",
+    "mongodb": "^7.9.1"
+  }
+}
