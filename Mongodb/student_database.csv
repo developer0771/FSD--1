@@ -1,0 +1,51 @@
+student_id,first_name,last_name,email,branch,semester,cgpa,attendance_percent
+STU0001,Saanvi,Agarwal,saanvi.agarwal@example.com,Computer Science and Engineering (Data Science),7,6.27,87
+STU0002,Neha,Verma,neha.verma@example.com,Electronics and Communication Engineering,5,7.17,66
+STU0003,Aditi,Kapoor,aditi.kapoor@example.com,Computer Science and Engineering (Data Science),3,9.53,63
+STU0004,Ishaan,Rao,ishaan.rao@example.com,Electronics and Communication Engineering,5,6.06,69
+STU0005,Aditi,Mehta,aditi.mehta@example.com,Computer Science and Engineering (Data Science),5,8.41,78
+STU0006,Ishaan,Nair,ishaan.nair@example.com,Mechanical Engineering,5,7.75,79
+STU0007,Arjun,Shah,arjun.shah@example.com,Information Technology,3,7.15,67
+STU0008,Dev,Nair,dev.nair@example.com,Computer Science and Engineering (Data Science),7,9.44,94
+STU0009,Kavya,Kapoor,kavya.kapoor@example.com,Information Technology,5,9.36,74
+STU0010,Yash,Nair,yash.nair@example.com,Information Technology,3,9.38,67
+STU0011,Naman,Kapoor,naman.kapoor@example.com,Mechanical Engineering,5,6.43,99
+STU0012,Naman,Patel,naman.patel@example.com,Information Technology,5,7.89,63
+STU0013,Riya,Chauhan,riya.chauhan@example.com,Mechanical Engineering,7,7.62,65
+STU0014,Diya,Verma,diya.verma@example.com,Information Technology,5,5.87,62
+STU0015,Naman,Mehta,naman.mehta@example.com,Computer Science and Engineering (Data Science),3,8.39,91
+STU0016,Arjun,Nair,arjun.nair@example.com,Mechanical Engineering,7,6.08,88
+STU0017,Ishaan,Patel,ishaan.patel@example.com,Computer Science and Engineering (Data Science),7,6.80,93
+STU0018,Vihaan,Shah,vihaan.shah@example.com,Information Technology,5,7.96,87
+STU0019,Neha,Patel,neha.patel@example.com,Computer Science and Engineering (Data Science),7,8.17,71
+STU0020,Saanvi,Das,saanvi.das@example.com,Computer Science and Engineering (Data Science),5,8.49,72
+STU0021,Aarav,Agarwal,aarav.agarwal@example.com,Electronics and Communication Engineering,7,8.12,67
+STU0022,Yash,Shah,yash.shah@example.com,Information Technology,3,8.53,84
+STU0023,Aarav,Verma,aarav.verma@example.com,Computer Science and Engineering (Data Science),5,5.94,75
+STU0024,Aditi,Patel,aditi.patel@example.com,Computer Science and Engineering,7,9.81,69
+STU0025,Dev,Shah,dev.shah@example.com,Computer Science and Engineering (Data Science),3,6.07,86
+STU0026,Naman,Joshi,naman.joshi@example.com,Mechanical Engineering,3,5.86,73
+STU0027,Arjun,Das,arjun.das@example.com,Electronics and Communication Engineering,7,8.84,60
+STU0028,Rohan,Patel,rohan.patel@example.com,Computer Science and Engineering (Data Science),3,6.01,84
+STU0029,Meera,Verma,meera.verma@example.com,Computer Science and Engineering,7,7.95,85
+STU0030,Diya,Agarwal,diya.agarwal@example.com,Mechanical Engineering,5,9.35,83
+STU0031,Diya,Patel,diya.patel@example.com,Mechanical Engineering,5,8.17,72
+STU0032,Diya,Kapoor,diya.kapoor@example.com,Computer Science and Engineering,3,6.78,94
+STU0033,Naman,Das,naman.das@example.com,Electronics and Communication Engineering,7,6.40,75
+STU0034,Vihaan,Das,vihaan.das@example.com,Electronics and Communication Engineering,3,8.70,88
+STU0035,Riya,Rao,riya.rao@example.com,Computer Science and Engineering,3,8.53,98
+STU0036,Dev,Das,dev.das@example.com,Electronics and Communication Engineering,5,7.30,91
+STU0037,Arjun,Joshi,arjun.joshi@example.com,Information Technology,5,8.24,88
+STU0038,Rohan,Bisht,rohan.bisht@example.com,Mechanical Engineering,3,5.57,84
+STU0039,Ananya,Chauhan,ananya.chauhan@example.com,Computer Science and Engineering,3,8.39,82
+STU0040,Yash,Joshi,yash.joshi@example.com,Electronics and Communication Engineering,7,7.62,76
+STU0041,Kavya,Bisht,kavya.bisht@example.com,Electronics and Communication Engineering,3,8.35,69
+STU0042,Aarav,Shah,aarav.shah@example.com,Electronics and Communication Engineering,7,8.21,73
+STU0043,Aarav,Kapoor,aarav.kapoor@example.com,Mechanical Engineering,3,5.75,83
+STU0044,Aarav,Joshi,aarav.joshi@example.com,Mechanical Engineering,3,5.97,73
+STU0045,Aditi,Das,aditi.das@example.com,Information Technology,3,6.06,73
+STU0046,Meera,Kapoor,meera.kapoor@example.com,Information Technology,7,5.73,87
+STU0047,Rohan,Shah,rohan.shah@example.com,Electronics and Communication Engineering,7,9.89,87
+STU0048,Neha,Mehta,neha.mehta@example.com,Mechanical Engineering,3,7.03,98
+STU0049,Rohan,Chauhan,rohan.chauhan@example.com,Computer Science and Engineering,5,7.96,68
+STU0050,Arjun,Bisht,arjun.bisht@example.com,Computer Science and Engineering,3,8.98,67
