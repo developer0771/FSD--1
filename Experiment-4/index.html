@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GraphQL query editor · Experiment 4</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f6f7fa; color: #182138; font: 16px/1.5 system-ui, sans-serif; }
+    main { width: min(1040px, 92%); margin: 8vh auto; }
+    small { color: #6841ae; font-weight: 700; letter-spacing: .1em; }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin: .25em 0; }
+    form { margin: 2rem 0 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    section { min-width: 0; }
+    label, h2 { display: block; font: 650 1rem system-ui; margin: 0 0 .7rem; }
+    textarea, pre { display: block; width: 100%; height: 17rem; margin: 0; border: 1px solid #c5cadd;
+      border-radius: 10px; padding: 1rem; font: 1rem/1.6 Consolas, monospace; }
+    textarea { resize: vertical; color: #332261; }
+    pre { background: #19233b; color: #bcf7dc; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+    button { background: #5c35a3; color: white; border: 0; border-radius: 7px; padding: .7rem 1.3rem;
+      font: 600 1rem system-ui; cursor: pointer; justify-self: start; }
+    button:hover { background: #482586; }
+    button:disabled { opacity: .7; }
+    @media (max-width: 650px) {
+      main { margin: 2rem auto; } form { grid-template-columns: 100%; }
+      textarea, pre { height: 12rem; } button { grid-row: 2; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <small>EXPERIMENT 04 / NODE.JS</small>
+    <h1>GraphQL query editor</h1>
+    <p>Run the sample query, then try <code>hello(name: "Asha")</code> or remove <code>course</code> to see how the response changes.</p>
+    <form>
+      <section>
+        <label for="query">Query</label>
+        <textarea id="query" required spellcheck="false">{
+  hello
+  course
+}</textarea>
+      </section>
+      <section>
+        <h2>Response</h2>
+        <pre aria-live="polite">Run a query to see the JSON response.</pre>
+      </section>
+      <button>Run query</button>
+    </form>
+    <code>POST /graphql</code>
+  </main>
+  <script>
+    const form = document.querySelector('form');
+    const output = document.querySelector('pre');
+    const button = form.querySelector('button');
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      button.disabled = true;
+      output.textContent = 'Running…';
+      try {
+        const response = await fetch('/graphql', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query: form.querySelector('textarea').value })
+        });
+        output.textContent = JSON.stringify(await response.json(), null, 2);
+      } catch {
+        output.textContent = 'Could not read a response. Check that the server is running.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
