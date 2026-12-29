@@ -31,14 +31,26 @@ Use Node.js 22 or 24. Run `npm ci` once from the **repository root**. The studen
 
 | Experiment | Command from the repository root | Check |
 | --- | --- | --- |
-| 4 | `npm run graphql` | [Query hello and course](http://127.0.0.1:3004/graphql?query=%7Bhello%20course%7D) |
+| 4 | `npm run graphql` | [Open the editor](http://127.0.0.1:3004/) or [query hello and course](http://127.0.0.1:3004/graphql?query=%7Bhello%20course%7D) |
 | 6 | `npm run pages` | [Home](http://127.0.0.1:3006/), [About](http://127.0.0.1:3006/about), [Contact](http://127.0.0.1:3006/contact) |
 | 7 | `npm run db:setup` | Prints the database and collection names |
 | 8 | `npm run db:students` | Shows three students older than 20 and four records remaining after deletion |
 
-The HTTP servers run until you press Ctrl+C. Experiment 4 uses the deprecated `express-graphql` package to match the lab listing. Use it only for the local exercise.
+**Experiment 4:** The editor sends a POST request to `/graphql` using `graphql-http`. Try `{ hello course }`, then `{ hello(name: "Asha") }`. GET queries still work at the same endpoint.
 
-**MongoDB:** Start a disposable MongoDB instance on 127.0.0.1:27017 with an empty `studentDB` before Experiment 7. Run Experiment 8 once after Experiment 7. It writes to `studentDB.students` using numeric IDs 1–5, updates ID 1 and deletes ID 5. Repeating the exercise with the same data will cause duplicate ID errors. Keep this data separate from the Experiment 9 API, which uses the same database and collection names with ObjectIds.
+**Experiment 6:** Each navigation link loads a separate HTML file through `fs.readFile`. The footer shows the requested route and its file. Unknown routes return HTTP 404. Stop either HTTP server with Ctrl+C.
+
+**Experiments 7 and 8:** Start MongoDB on `127.0.0.1:27017`. Both scripts use `studentDB.students` by default. Set `MONGODB_URI` for a different server or `MONGODB_DB` for a separate database. Use a dedicated lab database to keep the sample records separate from Experiment 9. For example, in PowerShell:
+
+```powershell
+$env:MONGODB_DB = 'fsd_lab'
+npm run db:setup
+npm run db:students
+```
+
+Setup verifies the collection and reuses it on later runs. Experiment 8 restores the five sample records, prints students older than 20, changes Asha’s age to 20 and deletes Arun. It counts only records marked `source: "experiment-8"` with IDs 1–5. If another record uses one of those IDs (including data from the earlier version), switch to a new lab database. The exercise stops before changing the conflicting record.
+
+**Tests:** Run `npm run test:labs` from the root with a local MongoDB server running. Tests use temporary HTTP ports and a randomly named test database, which is removed afterwards.
 
 ## Assessments
 
