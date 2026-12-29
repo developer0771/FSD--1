@@ -1,15 +1,21 @@
-const { MongoClient } = require('mongodb');
-const client = new MongoClient('mongodb://127.0.0.1');
-async function setup() {
-  await client.connect();
-  const db = client.db('studentDB');
+const withDatabase = require('./database');
+
+async function setup(db) {
   const filter = { name: 'students' };
-  if (!await db.listCollections(filter).hasNext()) {
-    await db.createCollection('students');
+  const exists = await db.listCollections(filter).hasNext();
+  if (!exists) await db.createCollection('students');
+
+  const collection = await db.listCollections(filter).next();
+  if (collection?.type !== 'collection') {
+    throw new Error('Could not verify the students collection.');
   }
+
   console.log('Database:', db.databaseName);
-  for await (const c of db.listCollections(filter)) {
-    console.log('Collection:', c.name);
-  }
+  console.log('Collection:', collection.name);
+  console.log(exists ? 'Reused existing collection.' : 'Created collection.');
 }
-setup().catch(console.error).finally(() => client.close());
+
+withDatabase(setup).catch(error => {
+  console.error('Setup failed:', error.message);
+  process.exitCode = 1;
+});
