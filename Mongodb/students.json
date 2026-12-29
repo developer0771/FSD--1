@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Saanvi Agarwal",
+    "age": 22,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Neha Verma",
+    "age": 20,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Aditi Kapoor",
+    "age": 20,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Ishaan Rao",
+    "age": 20,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Aditi Mehta",
+    "age": 19,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Ishaan Nair",
+    "age": 21,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Arjun Shah",
+    "age": 19,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Dev Nair",
+    "age": 21,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Kavya Kapoor",
+    "age": 21,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Yash Nair",
+    "age": 19,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Naman Kapoor",
+    "age": 19,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Naman Patel",
+    "age": 21,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Riya Chauhan",
+    "age": 21,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Diya Verma",
+    "age": 20,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Naman Mehta",
+    "age": 19,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Arjun Nair",
+    "age": 22,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Ishaan Patel",
+    "age": 21,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Vihaan Shah",
+    "age": 19,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Neha Patel",
+    "age": 21,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Saanvi Das",
+    "age": 20,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Aarav Agarwal",
+    "age": 20,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Yash Shah",
+    "age": 19,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Aarav Verma",
+    "age": 19,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Aditi Patel",
+    "age": 20,
+    "course": "Computer Science and Engineering"
+  },
+  {
+    "name": "Dev Shah",
+    "age": 19,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Naman Joshi",
+    "age": 20,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Arjun Das",
+    "age": 20,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Rohan Patel",
+    "age": 19,
+    "course": "Computer Science and Engineering (Data Science)"
+  },
+  {
+    "name": "Meera Verma",
+    "age": 20,
+    "course": "Computer Science and Engineering"
+  },
+  {
+    "name": "Diya Agarwal",
+    "age": 19,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Diya Patel",
+    "age": 20,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Diya Kapoor",
+    "age": 19,
+    "course": "Computer Science and Engineering"
+  },
+  {
+    "name": "Naman Das",
+    "age": 21,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Vihaan Das",
+    "age": 18,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Riya Rao",
+    "age": 18,
+    "course": "Computer Science and Engineering"
+  },
+  {
+    "name": "Dev Das",
+    "age": 21,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Arjun Joshi",
+    "age": 19,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Rohan Bisht",
+    "age": 18,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Ananya Chauhan",
+    "age": 20,
+    "course": "Computer Science and Engineering"
+  },
+  {
+    "name": "Yash Joshi",
+    "age": 20,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Kavya Bisht",
+    "age": 18,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Aarav Shah",
+    "age": 21,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Aarav Kapoor",
+    "age": 19,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Aarav Joshi",
+    "age": 18,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Aditi Das",
+    "age": 20,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Meera Kapoor",
+    "age": 22,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Rohan Shah",
+    "age": 20,
+    "course": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Neha Mehta",
+    "age": 18,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "name": "Rohan Chauhan",
+    "age": 19,
+    "course": "Computer Science and Engineering"
+  },
+  {
+    "name": "Arjun Bisht",
+    "age": 19,
+    "course": "Computer Science and Engineering"
+  }
+]
